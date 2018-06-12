@@ -1,7 +1,7 @@
 # java工作技术栈  
 2018-06-12
 ## 1、java基础
-### (1)集合类
+[java集合](https://github.com/wenwujun/java-skill-list/wiki/java%E9%9B%86%E5%90%88%E7%9B%AE%E5%BD%95)
 ### (2)并发包
 ### (3)IO/NIO
 ### (4)JVM
